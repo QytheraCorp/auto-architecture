@@ -1,0 +1,4 @@
+- Contains: data and business rules (`src/models/`), one model per concept (for example `ProductModel` in `src/models/product-model.__EXT__`).
+- May import: other models and `src/config/`. Never __FRAMEWORK_LABEL__, request or response objects, or views.
+- Models validate their input and return plain data. Data access lives here (in memory for now).
+- Reference: `src/models/home-model.__EXT__`.

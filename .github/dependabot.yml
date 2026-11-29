@@ -1,0 +1,13 @@
+# Keeps the CLI's own dependencies and GitHub Actions up to date.
+# Template dependencies live in templates/**/layer.json: use `npm run templates:outdated`.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

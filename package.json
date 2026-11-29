@@ -1,0 +1,64 @@
+{
+  "name": "auto-architecture",
+  "version": "2.0.0",
+  "description": "Standardized project architectures for teams and AI agents: generates MVC or Clean Architecture Node.js projects (JavaScript or TypeScript, Express, Fastify or NestJS) with AGENTS.md rules, generators and an architecture checker. Part of the Qythera infrastructure.",
+  "keywords": [
+    "architecture",
+    "clean-architecture",
+    "mvc",
+    "scaffold",
+    "generator",
+    "boilerplate",
+    "cli",
+    "ai",
+    "ai-agents",
+    "agents-md",
+    "claude-code",
+    "copilot",
+    "codex",
+    "express",
+    "fastify",
+    "nestjs",
+    "typescript",
+    "qythera"
+  ],
+  "author": "Qythera",
+  "contributors": [
+    "Kledson Vinicius"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "auto-architecture": "./bin/auto-architecture.js",
+    "dev-auto-generator": "./bin/auto-architecture.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node ./bin/auto-architecture.js",
+    "test": "node --test \"test/**/*.test.js\"",
+    "test:e2e": "node scripts/e2e.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "templates:outdated": "node scripts/update-template-deps.js",
+    "templates:update": "node scripts/update-template-deps.js --write"
+  },
+  "dependencies": {
+    "chalk": "^6.0.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.15.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1"
+  }
+}

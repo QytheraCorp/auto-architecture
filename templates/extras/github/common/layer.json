@@ -1,0 +1,5 @@
+{
+  "when": {
+    "_dot_github/workflows/docker.yml": "extra=docker"
+  }
+}

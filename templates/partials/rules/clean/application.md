@@ -1,0 +1,6 @@
+- Contains: one use case per business action (`src/application/use-cases/`), DTOs (`src/application/dtos/`) and application errors (`src/application/errors.__EXT__`).
+- May import: the domain and Node.js built-ins only.
+- A use case is a class with a single `execute(input)` method. It receives repository contracts through the constructor and never creates concrete classes.
+- It orchestrates entities and repositories, throws `NotFoundError` or `ConflictError` for expected failures and returns DTOs (plain, serializable objects), never entities.
+- Name use cases after the action (`CreateUser`, `CancelOrder`); files in kebab-case (`create-user.__EXT__`).
+- Reference: `src/application/use-cases/create-user.__EXT__`.

@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(__PM__ test)",
+      "Bash(__PM__ test:*)",
+@@if lang=ts
+      "Bash(__PM_RUN__ typecheck)",
+      "Bash(__PM_RUN__ build)",
+@@endif
+@@if extra=eslint
+      "Bash(__PM_RUN__ lint)",
+      "Bash(__PM_RUN__ format)",
+      "Bash(__PM_RUN__ format:check)",
+@@endif
+      "Bash(__CHECK__)",
+      "Bash(__GENERATE__:*)"
+    ]
+  }
+}

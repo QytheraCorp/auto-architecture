@@ -1,0 +1,3 @@
+- Everything is a plugin: routes are registered with `app.register(...)`. The not found and error handlers are set before the routes so every plugin inherits them.
+- A handler either returns the response or calls `reply.send(...)`; never both.
+- The app is built by `buildApp()` and only started in `src/server.__EXT__`. Tests use `app.inject(...)`, no network needed.

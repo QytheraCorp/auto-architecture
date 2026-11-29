@@ -1,0 +1,4 @@
+- Constructor injection always uses an explicit token: `constructor(@Inject(Service) private readonly service: Service)`. tsx and Vitest do not emit decorator metadata, so injection by type alone does not work.
+- Every controller and provider is registered in a module.
+- `reflect-metadata` is imported once, where the app is built, before `NestFactory.create`.
+- The app is built by `buildApp()` and only started in `src/server.ts`, where shutdown hooks are enabled.

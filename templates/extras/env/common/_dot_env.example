@@ -1,0 +1,3 @@
+# Copy this file to .env and adjust the values.
+PORT=3333
+NODE_ENV=development
