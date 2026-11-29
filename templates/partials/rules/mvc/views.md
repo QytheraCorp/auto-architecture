@@ -1,5 +1,0 @@
-- EJS templates in `src/views/`; shared pieces in `src/views/partials/`, included with `<%- include("partials/head") %>`.
-- Escape output with `<%= %>`; use `<%- %>` only for trusted HTML such as partials.
-- No logic beyond simple loops and conditions: compute the data in the model or the controller.
-- Styles and images live in `src/public/` and are referenced from the root (`/styles/style.css`).
-- Errors render `src/views/error.ejs` through the shared handlers; error pages are never rendered by hand.

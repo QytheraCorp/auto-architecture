@@ -1,7 +1,0 @@
-{
-  "package": {
-    "devDependencies": {
-      "typescript-eslint": "^8.73.0"
-    }
-  }
-}

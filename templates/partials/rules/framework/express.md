@@ -1,3 +1,0 @@
-- Express 5: async handlers may throw or reject and the error reaches the error handler, no wrapper needed.
-- The app is built by `buildApp()` and only started in `src/server.__EXT__`, so tests can create it without a fixed port.
-- Middleware order matters: body parser and static files first, then the routes, then the not found handler and the error handler.

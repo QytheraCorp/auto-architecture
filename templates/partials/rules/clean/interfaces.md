@@ -1,6 +1,0 @@
-- Contains: framework-agnostic HTTP controllers (`src/interfaces/http/controllers/`) and the HTTP types and error mapping (`src/interfaces/http/http.__EXT__`).
-- May import: application and domain. Never __FRAMEWORK_LABEL__ or another HTTP library.
-- A controller method receives an `HttpRequest` (`params`, `query`, `body`), calls one use case and returns an `HttpResponse` built with `ok(...)` or `created(...)`.
-- Every call is wrapped in `try`/`catch` returning `toErrorResponse(error)`; error responses are never built by hand.
-- Methods are arrow functions, so they can be handed to the routes without binding.
-- Reference: `src/interfaces/http/controllers/user-controller.__EXT__`.

@@ -1,9 +1,0 @@
-node_modules/
-coverage/
-package-lock.json
-# Markdown would turn __PLACEHOLDERS__ into bold text.
-templates/**/*.md
-# Templates with @@if blocks are only valid after rendering; the generated
-# projects are format-checked by `npm run test:e2e`.
-templates/extras/github/**/*.yml
-templates/extras/ai/assistants/claude/common/_dot_claude/settings.json
