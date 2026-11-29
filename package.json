@@ -1,6 +1,6 @@
 {
   "name": "auto-architecture",
-  "version": "2.0.0",
+  "version": "1.0.0",
   "description": "Standardized project architectures for teams and AI agents: generates MVC or Clean Architecture Node.js projects (JavaScript or TypeScript, Express, Fastify or NestJS) with AGENTS.md rules, generators and an architecture checker. Part of the Qythera infrastructure.",
   "keywords": [
     "architecture",
